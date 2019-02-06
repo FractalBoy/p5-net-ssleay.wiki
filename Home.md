@@ -1,9 +1,13 @@
 Need to add the following functions to add functionality to check untrusted cert chain.
 
 PEM_X509_INFO_read_bio
+
 sk_X509_INFO_num
+
 sk_X509_INFO_value
+
 sk_X509_new
+
 sk_X509_push
 
 Basic algorithm:
